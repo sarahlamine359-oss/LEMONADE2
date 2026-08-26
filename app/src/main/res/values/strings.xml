@@ -1,0 +1,16 @@
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">Lemonade</string>
+
+    <!-- Instructions affichées à l'écran -->
+    <string name="lemon_tree_text">Tap the lemon tree to select a lemon</string>
+    <string name="lemon_squeeze_text">Keep tapping the lemon to squeeze it</string>
+    <string name="lemon_drink_text">Tap the lemonade to drink it</string>
+    <string name="lemon_empty_glass_text">Tap the empty glass to start again</string>
+
+    <!-- Descriptions des images (pour l'accessibilité) -->
+    <string name="lemon_tree_description">Lemon tree</string>
+    <string name="lemon_squeeze_description">Lemon</string>
+    <string name="lemon_drink_description">Glass of lemonade</string>
+    <string name="lemon_empty_glass_description">Empty glass</string>
+</resources>
